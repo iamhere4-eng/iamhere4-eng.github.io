@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iamhere4-eng.github.io/al-office-web/sitemap.xml
